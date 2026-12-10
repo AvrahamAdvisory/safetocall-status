@@ -173,7 +173,8 @@ def main() -> int:
     def pct(a):
         return "n/a" if a["pct"] is None else f'{a["pct"]:.2f}% ({a["up"]}/{a["runs"]} runs)'
     lines = [
-        "# SafeToCall status", "",
+        '# <img src="https://safetocall.xyz/logo.png" alt="SafeToCall logo" width="32" height="32"> SafeToCall status', "",
+        "Uptime of [SafeToCall](https://safetocall.xyz): check the contract before your agent sends.", "",
         f"![status](badge-status.svg) ![uptime 30d](badge-uptime-30d.svg)", "",
         f"External checks of {BASE} from GitHub Actions, about every 10 minutes. Raw data: [`history/`](history/), "
         "machine-readable: [`status.json`](status.json).", "",
