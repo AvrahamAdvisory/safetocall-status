@@ -1,0 +1,2 @@
+utc,up,health_ok,health_ms,health_detail,mcp_ok,mcp_ms,mcp_detail,quote_ok,quote_ms,quote_detail,x402_ok,x402_ms,x402_detail
+2026-12-10T11:51:29Z,1,1,352,HTTP 200,1,221,HTTP 200 server=safetocall,1,773,HTTP 402 amount=50000,1,225,HTTP 200
