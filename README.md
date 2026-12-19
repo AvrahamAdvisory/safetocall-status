@@ -6,20 +6,20 @@ Uptime of [SafeToCall](https://safetocall.xyz): check the contract before your a
 
 External checks of https://safetocall.xyz from GitHub Actions, about every 10 minutes. Raw data: [`history/`](history/), machine-readable: [`status.json`](status.json).
 
-Last run: **2026-12-19T18:44:46Z** - all checks passed
+Last run: **2026-12-19T21:44:57Z** - all checks passed
 
 | check | last run | ms | 30-day pass rate |
 |---|---|---|---|
-| GET /v1/health | pass (HTTP 200) | 188 | 100.00% (26/26 runs) |
-| MCP initialize (POST /mcp) | pass (HTTP 200 server=safetocall) | 155 | 100.00% (26/26 runs) |
-| 402 quote (GET /v1/check, never charged) | pass (HTTP 402 amount=50000) | 519 | 100.00% (26/26 runs) |
-| GET /.well-known/x402 | pass (HTTP 200) | 160 | 100.00% (26/26 runs) |
+| GET /v1/health | pass (HTTP 200) | 182 | 100.00% (27/27 runs) |
+| MCP initialize (POST /mcp) | pass (HTTP 200 server=safetocall) | 152 | 100.00% (27/27 runs) |
+| 402 quote (GET /v1/check, never charged) | pass (HTTP 402 amount=50000) | 515 | 100.00% (27/27 runs) |
+| GET /.well-known/x402 | pass (HTTP 200) | 152 | 100.00% (27/27 runs) |
 
 | window | availability (all four pass) |
 |---|---|
 | 24h | 100.00% (6/6 runs) |
-| 7d | 100.00% (21/21 runs) |
-| 30d | 100.00% (26/26 runs) |
+| 7d | 100.00% (22/22 runs) |
+| 30d | 100.00% (27/27 runs) |
 
 History starts 2026-12-10T11:51:29Z. Until 30 days of runs exist, the 30-day number covers the runs so far.
 
