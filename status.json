@@ -1,26 +1,26 @@
 {
  "service": "https://safetocall.xyz",
- "checked_utc": "2026-12-21T01:52:04Z",
+ "checked_utc": "2026-12-21T08:30:06Z",
  "up_now": true,
  "last_run": {
   "health": {
    "ok": true,
-   "ms": 555,
+   "ms": 626,
    "detail": "HTTP 200"
   },
   "mcp": {
    "ok": true,
-   "ms": 402,
+   "ms": 586,
    "detail": "HTTP 200 server=safetocall"
   },
   "quote": {
    "ok": true,
-   "ms": 154,
+   "ms": 592,
    "detail": "HTTP 402 amount=50000"
   },
   "x402": {
    "ok": true,
-   "ms": 411,
+   "ms": 585,
    "detail": "HTTP 200"
   }
  },
@@ -31,35 +31,35 @@
    "pct": 100.0
   },
   "7d": {
-   "runs": 27,
-   "up": 27,
+   "runs": 28,
+   "up": 28,
    "pct": 100.0
   },
   "30d": {
-   "runs": 34,
-   "up": 34,
+   "runs": 35,
+   "up": 35,
    "pct": 100.0
   }
  },
  "availability_30d_per_check": {
   "health": {
-   "runs": 34,
-   "up": 34,
+   "runs": 35,
+   "up": 35,
    "pct": 100.0
   },
   "mcp": {
-   "runs": 34,
-   "up": 34,
+   "runs": 35,
+   "up": 35,
    "pct": 100.0
   },
   "quote": {
-   "runs": 34,
-   "up": 34,
+   "runs": 35,
+   "up": 35,
    "pct": 100.0
   },
   "x402": {
-   "runs": 34,
-   "up": 34,
+   "runs": 35,
+   "up": 35,
    "pct": 100.0
   }
  },
